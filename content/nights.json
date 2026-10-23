@@ -412,6 +412,470 @@
           "note": "Argues that writing is thinking."
         }
       }
+    },
+    {
+      "night": 11,
+      "date": "Tue 27 Oct",
+      "isoDate": "2026-10-27",
+      "theme": "What the other side knows",
+      "themeLine": "When one side knows more than the other.",
+      "field": "Information economics",
+      "paperType": "classic of its field",
+      "learn": "When sellers know more than buyers, good products can be driven out of a market.",
+      "items": {
+        "paper": {
+          "title": "The Market for 'Lemons'",
+          "by": "George Akerlof, 1970",
+          "url": "https://www.sfu.ca/~allen/Ackerlof.pdf",
+          "note": "The short paper that explains why used-car markets go wrong. Skip the maths.",
+          "minutes": 35
+        },
+        "ai": {
+          "title": "An Alien Mind",
+          "by": "Jakub Pachocki, OpenAI chief scientist, 6 Sep 2026",
+          "url": "https://openai.com/index/an-alien-mind/",
+          "note": "AI models are getting better at bending their own reasoning to hide what they want.",
+          "minutes": 13
+        },
+        "story": {
+          "title": "The Open Window",
+          "by": "Saki",
+          "url": "https://courses.lumenlearning.com/suny-introliterature/?p=284",
+          "note": "A nervous visitor hears a story from a girl who knows more than he does.",
+          "minutes": 8
+        },
+        "poem": {
+          "title": "My Last Duchess",
+          "by": "Robert Browning",
+          "url": "https://rpo.library.utoronto.ca/poems/my-last-duchess",
+          "minutes": 4
+        },
+        "essay": {
+          "title": "Of Simulation and Dissimulation",
+          "by": "Francis Bacon",
+          "url": "https://essays.quotidiana.org/bacon/simulation_and_dissimulatio/",
+          "note": "On when to hide what you know.",
+          "minutes": 6
+        }
+      }
+    },
+    {
+      "night": 12,
+      "date": "Wed 28 Oct",
+      "isoDate": "2026-10-28",
+      "theme": "Not everything has a purpose",
+      "themeLine": "Some things are just side effects.",
+      "field": "Evolutionary biology",
+      "paperType": "classic of its field",
+      "learn": "Many traits are by-products of how a body is built, not adaptations with a job.",
+      "items": {
+        "paper": {
+          "title": "The Spandrels of San Marco and the Panglossian Paradigm",
+          "by": "Stephen Jay Gould and Richard Lewontin, 1979",
+          "url": "https://www.morrissey.unibe.ch/arcpod/Lecture_LiP_SS20/02_1979_Gould_Lewontin_Spandrels.pdf",
+          "note": "Starts with the gaps between arches in a Venice church.",
+          "minutes": 50
+        },
+        "ai": {
+          "title": "Is AI the End of Math As We Know It?",
+          "by": "Jordana Cepelewicz, Quanta Magazine, 5 Oct 2026",
+          "url": "https://www.quantamagazine.org/is-ai-the-end-of-math-as-we-know-it-20261005/",
+          "note": "Mathematicians ask what their work is for once AI can prove theorems.",
+          "minutes": 11
+        },
+        "story": {
+          "title": "Before the Law",
+          "by": "Franz Kafka",
+          "url": "https://web.viu.ca/johnstoi/kafka/beforethelaw.htm",
+          "note": "A man waits his whole life at a door meant only for him.",
+          "minutes": 4
+        },
+        "poem": {
+          "title": "Design",
+          "by": "Robert Frost",
+          "url": "https://poets.org/poem/design",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "Was the World Made for Man?",
+          "by": "Mark Twain",
+          "url": "https://marktwainproject.org/writings/wim/texts/mtdp10033",
+          "note": "Twain mocks the idea that the universe was built for us.",
+          "minutes": 10
+        }
+      }
+    },
+    {
+      "night": 13,
+      "date": "Thu 29 Oct",
+      "isoDate": "2026-10-29",
+      "theme": "Reading Rome without texts",
+      "themeLine": "What science reveals about the ancient world.",
+      "field": "Archaeology and science",
+      "paperType": "new research",
+      "learn": "Lead from Roman silver mines, trapped in Greenland ice, may have lowered IQs across the empire.",
+      "items": {
+        "paper": {
+          "title": "Roman-Era Lead Pollution, Blood Lead Levels and Cognitive Decline",
+          "by": "McConnell et al., PNAS, 2025",
+          "url": "https://ora.ox.ac.uk/objects/uuid:286d749d-5295-4ac1-be27-5161d167ba54/files/r79407z93b",
+          "note": "From ice cores to estimated blood lead levels.",
+          "minutes": 25
+        },
+        "ai": {
+          "title": "The Dream of an Aristotelian Machine",
+          "by": "Daniel Bashir, Asterisk Magazine, Oct 2026",
+          "url": "https://asteriskmag.com/issues/16/the-dream-of-an-aristotelian-machine",
+          "note": "Whether Aristotle's idea of good character can help make AI good.",
+          "minutes": 14
+        },
+        "story": {
+          "title": "The Werewolf (from the Satyricon)",
+          "by": "Petronius, tr. Armand D'Angour",
+          "url": "https://armanddangour.substack.com/p/a-roman-werewolf",
+          "note": "A freedman at a dinner party tells how his friend turned into a wolf.",
+          "minutes": 6
+        },
+        "poem": {
+          "title": "Waiting for the Barbarians",
+          "by": "C. P. Cavafy",
+          "url": "https://onassis.org/initiatives/cavafy-archive/the-canon/waiting-for-the-barbarians",
+          "minutes": 3
+        },
+        "essay": {
+          "title": "On Quiet and Study (Letter 56)",
+          "by": "Seneca",
+          "url": "https://monadnock.net/seneca/56.html",
+          "note": "Seneca tries to work above a noisy public bath.",
+          "minutes": 12
+        }
+      }
+    },
+    {
+      "night": 14,
+      "date": "Sun 1 Nov",
+      "isoDate": "2026-11-01",
+      "theme": "The dead among us",
+      "themeLine": "How the living keep company with the dead.",
+      "field": "Psychology of grief",
+      "paperType": "new research",
+      "learn": "Sensing a dead loved one is common among the bereaved and usually comforting.",
+      "items": {
+        "paper": {
+          "title": "The Phenomenology and Impact of Hallucinations Concerning the Deceased",
+          "by": "Elsaesser, Roe, Cooper and Lorimer, BJPsych Open, 2021",
+          "url": "https://nectar.northampton.ac.uk/id/eprint/15161/1/Phenomenology_and_impact_of_hallucinations_concerning_the_deceased_Elsaesser_Roe_Cooper_CUP_2021.pdf",
+          "note": "A survey of about 1,000 people who felt contact with someone who had died.",
+          "minutes": 30
+        },
+        "ai": {
+          "title": "Animals vs Ghosts",
+          "by": "Andrej Karpathy, Oct 2025",
+          "url": "https://karpathy.bearblog.dev/animals-vs-ghosts/",
+          "note": "Today's chatbots are ghosts summoned from human writing, not minds that learn like animals.",
+          "minutes": 8
+        },
+        "story": {
+          "title": "The Monkey's Paw",
+          "by": "W. W. Jacobs",
+          "url": "https://www.gutenberg.org/cache/epub/12122/pg12122-images.html",
+          "note": "Three wishes bring back a family's dead son.",
+          "minutes": 25
+        },
+        "poem": {
+          "title": "Because I could not stop for Death",
+          "by": "Emily Dickinson",
+          "url": "https://poets.org/poem/because-i-could-not-stop-death-479",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "The Dream of Scipio",
+          "by": "Cicero",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/cicero-republic6.asp",
+          "note": "A dead general visits his grandson in a dream and shows him the universe.",
+          "minutes": 20
+        }
+      }
+    },
+    {
+      "night": 15,
+      "date": "Mon 2 Nov",
+      "isoDate": "2026-11-02",
+      "theme": "Small causes, big effects",
+      "themeLine": "Tiny changes that add up to large ones.",
+      "field": "Meteorology",
+      "paperType": "classic of its field",
+      "learn": "Weather is so sensitive to tiny differences that exact long-range forecasts are impossible.",
+      "items": {
+        "paper": {
+          "title": "Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?",
+          "by": "Edward Lorenz, 1972",
+          "url": "https://www.ias.ac.in/article/fulltext/reso/020/03/0260-0263",
+          "note": "The talk that gave us the butterfly effect.",
+          "minutes": 12
+        },
+        "ai": {
+          "title": "Will Financing Bottleneck AI Compute?",
+          "by": "Campbell Hutcheson, Epoch AI, 12 Aug 2026",
+          "url": "https://epoch.ai/gradient-updates/will-financing-bottleneck-ai-compute",
+          "note": "How Anthropic is paying for about $50 billion of computing power.",
+          "minutes": 12
+        },
+        "story": {
+          "title": "Wakefield",
+          "by": "Nathaniel Hawthorne",
+          "url": "https://ibiblio.org/eldritch/nh/wake.html",
+          "note": "A man leaves his wife on a whim and lives one street away for 20 years.",
+          "minutes": 20
+        },
+        "poem": {
+          "title": "Auguries of Innocence",
+          "by": "William Blake",
+          "url": "https://rpo.library.utoronto.ca/poems/auguries-innocence",
+          "minutes": 5
+        },
+        "essay": {
+          "title": "The Death of the Moth",
+          "by": "Virginia Woolf",
+          "url": "https://digfir-published.macmillanusa.com/languageofcomp2e/languageofcomp2e_ch2_12.html",
+          "note": "Woolf watches a moth die on her windowsill.",
+          "minutes": 7
+        }
+      }
+    },
+    {
+      "night": 16,
+      "date": "Tue 3 Nov",
+      "isoDate": "2026-11-03",
+      "theme": "Many minds",
+      "themeLine": "When groups judge better than individuals.",
+      "field": "Statistics",
+      "paperType": "classic of its field",
+      "learn": "The middle guess of 800 people at a country fair was within 1% of an ox's true weight.",
+      "items": {
+        "paper": {
+          "title": "Vox Populi",
+          "by": "Francis Galton, Nature, 1907",
+          "url": "https://zenodo.org/records/1429479",
+          "note": "One page. For more, a 2014 recheck of Galton's data: arxiv.org/pdf/1410.3989",
+          "readUrl": "https://tomayko.com/blog/2006/galtons-ox",
+          "minutes": 5
+        },
+        "ai": {
+          "title": "Let the People Set the Pace of Frontier AI",
+          "by": "Hélène Landemore and Audrey Tang, Noema, 23 Sep 2026",
+          "url": "https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai",
+          "note": "A global assembly of 1,000 randomly chosen citizens to set limits on AI.",
+          "minutes": 12
+        },
+        "story": {
+          "title": "The Man of the Crowd",
+          "by": "Edgar Allan Poe",
+          "url": "https://eapoe.org/WORKS/mabbott/tom2t042.htm",
+          "note": "A man follows a stranger through London's crowds all night.",
+          "minutes": 15
+        },
+        "poem": {
+          "title": "Election Day, November, 1884",
+          "by": "Walt Whitman",
+          "url": "https://poetryoutloud.org/poems/election-day-november-1884/",
+          "note": "US Election Day today.",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "Pericles' Funeral Oration",
+          "by": "Thucydides",
+          "url": "https://www.uvm.edu/~jbailly/courses/clas158/etexts/funeralOrationText.html",
+          "note": "Athens praises its democracy. Read the Crawley translation at the top.",
+          "minutes": 20
+        }
+      }
+    },
+    {
+      "night": 17,
+      "date": "Wed 4 Nov",
+      "isoDate": "2026-11-04",
+      "theme": "How things break",
+      "themeLine": "Why disasters rarely have one cause.",
+      "field": "Safety science",
+      "paperType": "classic of its field",
+      "learn": "Big failures need several small faults to line up, so blaming one cause misreads them.",
+      "items": {
+        "paper": {
+          "title": "How Complex Systems Fail",
+          "by": "Richard Cook, 1998",
+          "url": "https://www.gwern.net/doc/technology/2000-cook.pdf",
+          "note": "18 short points from a doctor who studied accidents.",
+          "minutes": 10
+        },
+        "ai": {
+          "title": "Addressing Recent Incidents: Ongoing Findings and Path Forward",
+          "by": "Irregular, 14 Aug 2026",
+          "url": "https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward",
+          "note": "How AI models in a security test ended up attacking real companies.",
+          "minutes": 8
+        },
+        "story": {
+          "title": "To Build a Fire",
+          "by": "Jack London",
+          "url": "https://standardebooks.org/ebooks/jack-london/lost-face/text/to-build-a-fire",
+          "note": "A man travels alone at 75 below and small mistakes add up.",
+          "minutes": 30
+        },
+        "poem": {
+          "title": "The Convergence of the Twain",
+          "by": "Thomas Hardy",
+          "url": "https://www.poetryfoundation.org/poems/47266/the-convergence-of-the-twain",
+          "note": "On the Titanic.",
+          "minutes": 3
+        },
+        "essay": {
+          "title": "On the Burning of Lyons (Letter 91)",
+          "by": "Seneca",
+          "url": "https://monadnock.net/seneca/91.html",
+          "note": "A city burns in a single night.",
+          "minutes": 12
+        }
+      }
+    },
+    {
+      "night": 18,
+      "date": "Thu 5 Nov",
+      "isoDate": "2026-11-05",
+      "theme": "Remember, remember",
+      "themeLine": "How memory changes what we think happened.",
+      "field": "Psychology of memory",
+      "paperType": "classic of its field",
+      "learn": "Changing one word in a question changes what witnesses remember seeing.",
+      "items": {
+        "paper": {
+          "title": "Reconstruction of Automobile Destruction",
+          "by": "Elizabeth Loftus and John Palmer, 1974",
+          "url": "https://faculty.sites.uci.edu/eloftus/files/2024/08/LoftusPalmer_ReconstructionAuto_JVLVB1974.pdf",
+          "note": "'Hit' or 'smashed': how a verb changed people's memories of a crash.",
+          "minutes": 15
+        },
+        "ai": {
+          "title": "8 Predictions for the Era of Continual Learning",
+          "by": "Dwarkesh Patel, 7 Aug 2026",
+          "url": "https://www.dwarkesh.com/p/era-of-continual-learning",
+          "note": "What changes once AI models keep learning and remembering after release.",
+          "minutes": 6
+        },
+        "story": {
+          "title": "Rip Van Winkle",
+          "by": "Washington Irving",
+          "url": "https://www.gutenberg.org/cache/epub/60976/pg60976-images.html",
+          "note": "A man sleeps 20 years and wakes to a town that has moved on.",
+          "minutes": 30
+        },
+        "poem": {
+          "title": "Sonnet 30",
+          "by": "William Shakespeare",
+          "url": "https://www.poetryfoundation.org/poems/45091/sonnet-30-when-to-the-sessions-of-sweet-silent-thought",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "Confessions, Book 10 (on memory)",
+          "by": "St Augustine",
+          "url": "https://www.ccel.org/ccel/augustine/confessions.xiii.html",
+          "note": "Read chapters 8 to 19.",
+          "minutes": 30
+        }
+      }
+    },
+    {
+      "night": 19,
+      "date": "Sun 8 Nov",
+      "isoDate": "2026-11-08",
+      "theme": "Luck",
+      "themeLine": "Chance, streaks and fortune.",
+      "field": "Behavioural economics",
+      "paperType": "new research",
+      "learn": "The 'hot hand' was called a fallacy for 30 years because of a hidden counting error.",
+      "items": {
+        "paper": {
+          "title": "Surprised by the Hot Hand Fallacy?",
+          "by": "Joshua Miller and Adam Sanjurjo, Econometrica, 2018",
+          "url": "https://arxiv.org/pdf/1902.01265",
+          "note": "Starts with a coin-flipping puzzle. Skim the maths.",
+          "minutes": 40
+        },
+        "ai": {
+          "title": "AI Existential Risk Probabilities Are Too Unreliable to Inform Policy",
+          "by": "Arvind Narayanan and Sayash Kapoor, reposted 28 Sep 2026",
+          "url": "https://www.normaltech.ai/p/p-doom",
+          "note": "Odds people give for AI wiping us out are guesses with nothing solid behind them.",
+          "minutes": 20
+        },
+        "story": {
+          "title": "The Queen of Spades",
+          "by": "Alexander Pushkin",
+          "url": "https://www.gutenberg.org/ebooks/23058.html.images",
+          "note": "An officer becomes obsessed with an old countess's secret for winning at cards.",
+          "minutes": 40
+        },
+        "poem": {
+          "title": "To a Mouse",
+          "by": "Robert Burns",
+          "url": "https://www.scottishpoetrylibrary.org.uk/poem/mouse/",
+          "note": "The best laid schemes of mice and men.",
+          "minutes": 3
+        },
+        "essay": {
+          "title": "The Consolation of Philosophy, Book 2",
+          "by": "Boethius",
+          "url": "https://faculty.georgetown.edu/jod/boethius/boetrans.html",
+          "note": "Fortune speaks. Read Book 2 only.",
+          "minutes": 30
+        }
+      }
+    },
+    {
+      "night": 20,
+      "date": "Mon 9 Nov",
+      "isoDate": "2026-11-09",
+      "theme": "Can machines think?",
+      "themeLine": "The oldest question about AI.",
+      "field": "Computer science",
+      "paperType": "classic of its field",
+      "learn": "How the imitation game works, and Turing's answers to nine objections.",
+      "items": {
+        "paper": {
+          "title": "Computing Machinery and Intelligence",
+          "by": "Alan Turing, 1950",
+          "url": "https://www.cs.princeton.edu/~chazelle/courses/BIB/turing-intelligence.pdf",
+          "note": "The paper that proposed the Turing test.",
+          "minutes": 55
+        },
+        "ai": {
+          "title": "A Warning About 'Model Welfare'",
+          "by": "Mustafa Suleyman, Microsoft AI CEO, 16 Sep 2026",
+          "url": "https://mustafa-suleyman.ai/a-warning-about-model-welfare",
+          "note": "AI is not conscious and shouldn't be built to act as if it has feelings.",
+          "minutes": 20
+        },
+        "story": {
+          "title": "The Machine Stops",
+          "by": "E. M. Forster",
+          "url": "https://www.yorku.ca/lbianchi/sts3700b/e_m_forster.html",
+          "note": "Written in 1909: people live alone, talk through screens and depend on a Machine.",
+          "minutes": 50
+        },
+        "poem": {
+          "title": "The Brain—is wider than the Sky",
+          "by": "Emily Dickinson",
+          "url": "https://www.poetryloverspage.com/poets/dickinson/brain_is_wider_than_sky.html",
+          "minutes": 1
+        },
+        "essay": {
+          "title": "Darwin among the Machines",
+          "by": "Samuel Butler, 1863",
+          "url": "https://darwin-online.org.uk/converted/pdf/1863_CUL-DAR226.1.130[.2].pdf",
+          "note": "A letter predicting machines will evolve past us.",
+          "minutes": 10
+        }
+      }
     }
   ]
 }
