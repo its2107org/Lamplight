@@ -875,6 +875,461 @@
           "minutes": 10
         }
       }
+    },
+    {
+      "night": 21,
+      "date": "Sun 22 Nov",
+      "isoDate": "2026-11-22",
+      "theme": "Shared things",
+      "themeLine": "What happens to things everyone owns.",
+      "field": "Ecology",
+      "paperType": "classic of its field",
+      "learn": "Hardin argued that anything free for all to use, like a common pasture, gets used up.",
+      "items": {
+        "paper": {
+          "title": "The Tragedy of the Commons",
+          "by": "Garrett Hardin, Science, 1968",
+          "url": "https://dlc.dlib.indiana.edu/dlc/bitstreams/7fbfe35e-0c67-40db-938f-754f1f05df83/download",
+          "note": "Elinor Ostrom later won a Nobel for showing how communities avoid this.",
+          "minutes": 25
+        },
+        "ai": {
+          "title": "AI and Our Economic Future",
+          "by": "Charles I. Jones (Stanford), Journal of Economic Perspectives, Aug 2026",
+          "url": "https://www.aeaweb.org/doi/10.1257/jep.20261505",
+          "note": "Free PDF on the page. Tasks only people can do may limit how much AI speeds up growth.",
+          "minutes": 25
+        },
+        "story": {
+          "title": "The Happy Prince",
+          "by": "Oscar Wilde",
+          "url": "https://www.gutenberg.org/files/902/902-h/902-h.htm",
+          "note": "A statue gives away its gold to the city's poor. First story on the page.",
+          "minutes": 15
+        },
+        "poem": {
+          "title": "The World Is Too Much with Us",
+          "by": "William Wordsworth",
+          "url": "https://rpo.library.utoronto.ca/poems/world-too-much-us",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "On the Pleasure of Hating",
+          "by": "William Hazlitt",
+          "url": "https://essays.quotidiana.org/hazlitt/pleasure_of_hating/",
+          "minutes": 18
+        }
+      }
+    },
+    {
+      "night": 22,
+      "date": "Mon 23 Nov",
+      "isoDate": "2026-11-23",
+      "theme": "Everyone is connected",
+      "themeLine": "How a few steps link any two people.",
+      "field": "Network science",
+      "paperType": "classic of its field",
+      "learn": "Adding just a few random shortcuts puts any two points in a network only a few steps apart.",
+      "items": {
+        "paper": {
+          "title": "Collective Dynamics of 'Small-World' Networks",
+          "by": "Duncan Watts and Steven Strogatz, Nature, 1998",
+          "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f24/wrap/readings/Watts+Strogatz-Nature-1998-393440a0.pdf",
+          "note": "Three pages. Scroll past the first page, which is from another article.",
+          "minutes": 12
+        },
+        "ai": {
+          "title": "2026 in LLMs (So Far)",
+          "by": "Simon Willison, 27 Sep 2026",
+          "url": "https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/",
+          "note": "A month-by-month review of AI this year. Skim.",
+          "minutes": 25
+        },
+        "story": {
+          "title": "The Postmaster",
+          "by": "Rabindranath Tagore",
+          "url": "https://scalar.lehigh.edu/literature-of-colonial-south-asia/rabindranath-tagore-the-postmaster-short-story",
+          "note": "A lonely postmaster and the village girl who looks after him.",
+          "minutes": 12
+        },
+        "poem": {
+          "title": "Dover Beach",
+          "by": "Matthew Arnold",
+          "url": "https://rpo.library.utoronto.ca/poems/dover-beach",
+          "minutes": 3
+        },
+        "essay": {
+          "title": "Meditation XVII (No Man Is an Island)",
+          "by": "John Donne",
+          "url": "https://www.uv.es/~calaforr/donne.htm",
+          "note": "Written while Donne was seriously ill.",
+          "minutes": 5
+        }
+      }
+    },
+    {
+      "night": 23,
+      "date": "Tue 24 Nov",
+      "isoDate": "2026-11-24",
+      "theme": "Greek machines",
+      "themeLine": "What the ancient Greeks could build.",
+      "field": "History of science",
+      "paperType": "new research",
+      "learn": "A 2,000-year-old Greek device used bronze gears to show where the planets would be.",
+      "items": {
+        "paper": {
+          "title": "A Model of the Cosmos in the Ancient Greek Antikythera Mechanism",
+          "by": "Freeth et al., Scientific Reports, 2021",
+          "url": "https://www.nature.com/articles/s41598-021-84310-w",
+          "note": "Look at the pictures. Skip the gear maths.",
+          "minutes": 30
+        },
+        "ai": {
+          "title": "Taking Jaggedness Seriously",
+          "by": "Helen Toner, Rising Tide, Nov 2025",
+          "url": "https://helentoner.substack.com/p/taking-jaggedness-seriously",
+          "note": "Why AI may stay brilliant at some tasks and poor at others.",
+          "minutes": 25
+        },
+        "story": {
+          "title": "The Nose",
+          "by": "Nikolai Gogol",
+          "url": "https://standardebooks.org/ebooks/nikolai-gogol/short-fiction/various-translators/text/the-nose",
+          "note": "A St Petersburg official wakes up without his nose.",
+          "minutes": 25
+        },
+        "poem": {
+          "title": "Archaic Torso of Apollo",
+          "by": "Rainer Maria Rilke, tr. Stephen Mitchell",
+          "url": "https://poets.org/poem/archaic-torso-apollo",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "On the Republic, Book 1 (Archimedes' globe)",
+          "by": "Cicero",
+          "url": "https://math.nyu.edu/Archimedes/Sphere/SphereSources.html",
+          "note": "Scroll to the Cicero passage. A Roman general takes home Archimedes' moving model of the heavens.",
+          "minutes": 5
+        }
+      }
+    },
+    {
+      "night": 24,
+      "date": "Wed 25 Nov",
+      "isoDate": "2026-11-25",
+      "theme": "Buried by Vesuvius",
+      "themeLine": "What the eruption of AD 79 left behind.",
+      "field": "Volcanology",
+      "paperType": "new research",
+      "learn": "Heat from the eruption turned a young man's brain into glass.",
+      "items": {
+        "paper": {
+          "title": "Unique Formation of Organic Glass from a Human Brain in the Vesuvius Eruption of 79 CE",
+          "by": "Giordano et al., Scientific Reports, 2025",
+          "url": "https://doi.org/10.1038/s41598-025-88894-5",
+          "note": "Found in Herculaneum.",
+          "minutes": 15
+        },
+        "ai": {
+          "title": "We Read an Entire Scroll Without Ever Opening It",
+          "by": "Vesuvius Challenge, 25 Jun 2026",
+          "url": "https://scrollprize.org/firstscroll",
+          "note": "AI read a burnt Herculaneum scroll from X-ray scans.",
+          "minutes": 6
+        },
+        "story": {
+          "title": "An Occurrence at Owl Creek Bridge",
+          "by": "Ambrose Bierce",
+          "url": "https://gutenberg.org/files/375/375-h/375-h.htm",
+          "note": "A man is about to be hanged from a bridge.",
+          "minutes": 18
+        },
+        "poem": {
+          "title": "The Second Coming",
+          "by": "W. B. Yeats",
+          "url": "https://www.poetryfoundation.org/poems/43290/the-second-coming",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "Letters 6.16 and 6.20 (on Vesuvius)",
+          "by": "Pliny the Younger",
+          "url": "https://cmuntz.hosted.uark.edu/texts/pliny-the-younger/pliny-on-vesuvius.html",
+          "note": "His uncle sails towards the eruption.",
+          "minutes": 15
+        }
+      }
+    },
+    {
+      "night": 25,
+      "date": "Thu 26 Nov",
+      "isoDate": "2026-11-26",
+      "theme": "Sorting",
+      "themeLine": "How mild preferences can split a city.",
+      "field": "Sociology",
+      "paperType": "classic of its field",
+      "learn": "Even people happy to live as a minority can end up fully segregated.",
+      "items": {
+        "paper": {
+          "title": "Dynamic Models of Segregation",
+          "by": "Thomas Schelling, Journal of Mathematical Sociology, 1971",
+          "url": "https://www.suz.uzh.ch/dam/jcr:00000000-68cb-72db-ffff-ffffff8071db/04.02%7B_%7Dschelling%7B_%7D71.pdf",
+          "note": "Long. Read the first 10 pages and look at the diagrams.",
+          "minutes": 30
+        },
+        "ai": {
+          "title": "Import AI 477: In Which I Tell the IMF the Singularity Has Begun",
+          "by": "Jack Clark, Import AI, 19 Oct 2026",
+          "url": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/",
+          "note": "A speech arguing AI has started speeding up science.",
+          "minutes": 13
+        },
+        "story": {
+          "title": "Miss Brill",
+          "by": "Katherine Mansfield",
+          "url": "https://human.libretexts.org/Courses/Lumen_Learning/Book%3A_Introduction_to_Creative_Writing_(Lumen)/03%3A_Writing_Fiction/03.9%3A_Short_Story%3A_Miss_Brill",
+          "note": "A woman's Sunday afternoon in the park.",
+          "minutes": 9
+        },
+        "poem": {
+          "title": "Love (III)",
+          "by": "George Herbert",
+          "url": "https://www.poetryfoundation.org/poems/44367/love-iii",
+          "minutes": 2
+        },
+        "essay": {
+          "title": "A Dissertation upon Roast Pig",
+          "by": "Charles Lamb",
+          "url": "https://gutenberg.org/cache/epub/43566/pg43566-images.html",
+          "note": "A comic history of how roast pork was discovered.",
+          "minutes": 12
+        }
+      }
+    },
+    {
+      "night": 26,
+      "date": "Sun 29 Nov",
+      "isoDate": "2026-11-29",
+      "theme": "How much we can hold",
+      "themeLine": "The limits of attention and memory.",
+      "field": "Cognitive psychology",
+      "paperType": "classic of its field",
+      "learn": "We can hold about seven things in mind at once, but grouping them lets us hold far more.",
+      "items": {
+        "paper": {
+          "title": "The Magical Number Seven, Plus or Minus Two",
+          "by": "George Miller, Psychological Review, 1956",
+          "url": "https://labs.la.utexas.edu/gilden/files/2016/04/MagicNumberSeven-Miller1956.pdf",
+          "note": "Famous for its jokey opening. Skim the middle.",
+          "minutes": 30
+        },
+        "ai": {
+          "title": "Is AI Making Us Dumber?",
+          "by": "Shelly Fan, Singularity Hub, 16 Jul 2026",
+          "url": "https://singularityhub.com/2026/07/16/is-ai-making-us-dumber/",
+          "note": "What studies say about leaning on chatbots to think.",
+          "minutes": 5
+        },
+        "story": {
+          "title": "The Yellow Wallpaper",
+          "by": "Charlotte Perkins Gilman",
+          "url": "https://www.gutenberg.org/files/1952/1952-h/1952-h",
+          "note": "A woman confined to a room for a 'rest cure'.",
+          "minutes": 27
+        },
+        "poem": {
+          "title": "Kubla Khan",
+          "by": "Samuel Taylor Coleridge",
+          "url": "https://www.poetryfoundation.org/poems/43991/kubla-khan",
+          "note": "Left unfinished when a visitor interrupted him.",
+          "minutes": 4
+        },
+        "essay": {
+          "title": "Pensées: Diversion",
+          "by": "Blaise Pascal",
+          "url": "https://www.gutenberg.org/ebooks/18269",
+          "note": "Read fragments 139 to 143.",
+          "minutes": 10
+        }
+      }
+    },
+    {
+      "night": 27,
+      "date": "Mon 30 Nov",
+      "isoDate": "2026-11-30",
+      "theme": "Other voices",
+      "themeLine": "Whether we can understand other species.",
+      "field": "Marine biology",
+      "paperType": "new research",
+      "learn": "Sperm whales vary the timing of their clicks, giving them far more distinct calls than anyone thought.",
+      "items": {
+        "paper": {
+          "title": "Contextual and Combinatorial Structure in Sperm Whale Vocalisations",
+          "by": "Sharma et al., Nature Communications, 2024",
+          "url": "https://nature.com/articles/s41467-024-47221-8.pdf",
+          "note": "Look at the figures first.",
+          "minutes": 30
+        },
+        "ai": {
+          "title": "How to Speak Whale",
+          "by": "Matthew Ponsford, Northeastern Global News, 22 Oct 2026",
+          "url": "https://news.northeastern.edu/2026/10/22/how-to-speak-whale/",
+          "note": "How Project CETI uses AI to decode whale calls.",
+          "minutes": 8
+        },
+        "story": {
+          "title": "Cat Pictures Please",
+          "by": "Naomi Kritzer",
+          "url": "https://clarkesworldmagazine.com/kritzer_01_15/",
+          "note": "Modern. A kindly AI tries to help the people it watches online.",
+          "minutes": 15
+        },
+        "poem": {
+          "title": "Dulce et Decorum Est",
+          "by": "Wilfred Owen",
+          "url": "https://rpo.library.utoronto.ca/content/dulce-et-decorum-est",
+          "minutes": 3
+        },
+        "essay": {
+          "title": "On the Intelligence of Animals",
+          "by": "Plutarch",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Intelligence_of_Animals*/A.html",
+          "note": "Read the first page only.",
+          "minutes": 25
+        }
+      }
+    },
+    {
+      "night": 28,
+      "date": "Tue 1 Dec",
+      "isoDate": "2026-12-01",
+      "theme": "Why cooperate?",
+      "themeLine": "How selfish players learn to work together.",
+      "field": "Game theory",
+      "paperType": "classic of its field",
+      "learn": "In a computer tournament, the simplest strategy won: cooperate first, then copy the other player's last move.",
+      "items": {
+        "paper": {
+          "title": "The Evolution of Cooperation",
+          "by": "Robert Axelrod and William Hamilton, Science, 1981",
+          "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f25/wrap/readings/Axelrod+Hamilton-evolution-cooperation-1981.pdf",
+          "minutes": 25
+        },
+        "ai": {
+          "title": "Genie 4: A New Generation of World Simulation",
+          "by": "Google DeepMind, 27 Oct 2026",
+          "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+          "note": "An AI that builds explorable worlds in real time.",
+          "minutes": 10
+        },
+        "story": {
+          "title": "A Witch's Guide to Escape: A Practical Compendium of Portal Fantasies",
+          "by": "Alix E. Harrow",
+          "url": "https://apex-magazine.com/a-witchs-guide-to-escape-a-practical-compendium-of-portal-fantasies/",
+          "note": "Modern. A librarian helps a boy escape through books.",
+          "minutes": 20
+        },
+        "poem": {
+          "title": "Elegy Written in a Country Churchyard",
+          "by": "Thomas Gray",
+          "url": "https://rpo.library.utoronto.ca/poems/elegy-written-country-churchyard",
+          "minutes": 8
+        },
+        "essay": {
+          "title": "On Running After One's Hat",
+          "by": "G. K. Chesterton",
+          "url": "https://essays.quotidiana.org/chesterton/running_after_ones_hat/",
+          "minutes": 7
+        }
+      }
+    },
+    {
+      "night": 29,
+      "date": "Wed 2 Dec",
+      "isoDate": "2026-12-02",
+      "theme": "Why maths works",
+      "themeLine": "Maths invented for its own sake keeps describing the real world.",
+      "field": "Mathematics",
+      "paperType": "classic of its field",
+      "learn": "Newton's law of gravity, built from rough data, proved accurate far beyond what he could measure.",
+      "items": {
+        "paper": {
+          "title": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+          "by": "Eugene Wigner, 1960",
+          "url": "https://math.dartmouth.edu/~matc/MathDrama/reading/Wigner.html",
+          "minutes": 25
+        },
+        "ai": {
+          "title": "Why the Legendary Erdős Problems Are Falling to AI",
+          "by": "Konstantin Kakaes, Quanta Magazine, 3 Aug 2026",
+          "url": "https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/",
+          "minutes": 12
+        },
+        "story": {
+          "title": "The Country of the Blind",
+          "by": "H. G. Wells",
+          "url": "https://standardebooks.org/ebooks/h-g-wells/short-fiction/text/the-country-of-the-blind",
+          "note": "A climber falls into a valley where everyone is blind.",
+          "minutes": 35
+        },
+        "poem": {
+          "title": "The Definition of Love",
+          "by": "Andrew Marvell",
+          "url": "https://rpo.library.utoronto.ca/poems/definition-love",
+          "minutes": 3
+        },
+        "essay": {
+          "title": "Circles",
+          "by": "Ralph Waldo Emerson",
+          "url": "https://standardebooks.org/ebooks/ralph-waldo-emerson/essays/text/circles",
+          "minutes": 20
+        }
+      }
+    },
+    {
+      "night": 30,
+      "date": "Thu 3 Dec",
+      "isoDate": "2026-12-03",
+      "theme": "Appetite",
+      "themeLine": "Drugs that change what we want.",
+      "field": "Pharmacology",
+      "paperType": "new research",
+      "learn": "In a small trial, low-dose semaglutide cut how much heavy drinkers drank and how much they craved alcohol.",
+      "items": {
+        "paper": {
+          "title": "Once-Weekly Semaglutide in Adults With Alcohol Use Disorder",
+          "by": "Hendershot et al., JAMA Psychiatry, 2025",
+          "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811",
+          "note": "Semaglutide is the drug in Ozempic.",
+          "minutes": 20
+        },
+        "ai": {
+          "title": "AI Helps Stanford Scientists Discover a 'Natural Ozempic'",
+          "by": "Stanford Medicine, 4 Nov 2026",
+          "url": "https://sciencedaily.com/releases/2026/11/261104004909.htm",
+          "note": "An AI search found a natural molecule that curbs appetite in animals.",
+          "minutes": 8
+        },
+        "story": {
+          "title": "The Open Boat",
+          "by": "Stephen Crane",
+          "url": "https://www.macmillanlearning.com/studentresources/college/english/meyerlit9e/readings/crane%20the%20open%20boat.pdf",
+          "note": "Four shipwrecked men in a lifeboat try to reach shore.",
+          "minutes": 40
+        },
+        "poem": {
+          "title": "Ulysses",
+          "by": "Alfred, Lord Tennyson",
+          "url": "https://rpo.library.utoronto.ca/poems/ulysses",
+          "minutes": 5
+        },
+        "essay": {
+          "title": "Letter to Menoeceus",
+          "by": "Epicurus",
+          "url": "https://classics.mit.edu/Epicurus/menoec.html",
+          "note": "Epicurus on which desires to follow.",
+          "minutes": 9
+        }
+      }
     }
   ]
 }
