@@ -117,7 +117,7 @@ final class ContentStore: ObservableObject {
                     return savePDF(data, piece: piece, base: base)
                 }
                 // News sites often show only a teaser to strangers: then the original page (where
-                // The owner may be signed in) is better than a few paragraphs.
+                // the owner may be signed in) is better than a few paragraphs.
                 let minimum = piece.kind == .poem ? 12 : (piece.kind == .saved || piece.kind == .pick ? 300 : 120)
                 guard article.words >= minimum, !article.html.isEmpty else { break }
                 if let data = try? JSONEncoder().encode(article) {
