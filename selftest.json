@@ -1,0 +1,1496 @@
+{
+  "originalPage" : 18,
+  "pdf" : 26,
+  "pieces" : 155,
+  "results" : [
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.econlib.org\/library\/Essays\/hykKnw.html",
+      "night" : 1,
+      "result" : "text",
+      "seconds" : 3,
+      "start" : "I AER, 1945 The Use of Knowledge in Society by Friedrich A. Hayek What is the problem we wish to solve when we try to construct a rational economic order?",
+      "title" : "The Use of Knowledge in Society",
+      "words" : 5505
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.anthropic.com\/research\/self-replicating-ai",
+      "night" : 1,
+      "result" : "text",
+      "seconds" : 2,
+      "start" : "William Zhou, Daniel Freeman Our experiments suggest that small AI models may be months away from being capable enough to self-replicate on commercial internet-of-things (IoT) devices, like smart ovens and",
+      "title" : "AI Models May Be Capable of Self-Replicating Without Access to a Datacenter",
+      "words" : 4878
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/fee.org\/resources\/i-pencil\/",
+      "minutes" : 12,
+      "night" : 1,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "I, Pencil"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/americanliterature.com\/author\/leo-tolstoy\/short-story\/how-much-land-does-a-man-need",
+      "night" : 1,
+      "result" : "text",
+      "seconds" : 1,
+      "start" : "An elder sister came to visit her younger sister in the country. The elder was married to a tradesman in town, the younger to a peasant in the village. As",
+      "title" : "How Much Land Does a Man Need?",
+      "words" : 6160
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/46565\/ozymandias",
+      "night" : 1,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "I met a traveller from an antique land Who said: Two vast and trunkless legs of stone Stand in the desert. Near them, on the sand, Half sunk, a shattered",
+      "title" : "Ozymandias",
+      "words" : 127
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/fermatslibrary.com\/s\/is-justified-true-belief-knowledge",
+      "minutes" : 9,
+      "night" : 2,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Is Justified True Belief Knowledge?"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/snscratchpad.com\/posts\/models-as-insider-risks\/",
+      "night" : 2,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "As traditional software systems were being deployed across the economy over the last few decades, we had the tools and capability to trace behaviors to a specific code path. That",
+      "title" : "Models as Insider Risks in the Super Intelligence Era",
+      "words" : 785
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/classics.mit.edu\/Epictetus\/epicench.html",
+      "night" : 2,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Commentary: A few comments have been posted about The Enchiridion . Download: A 40k text-only version is available for download . The Enchiridion By Epictetus Written 135 A.C.E. Translated by",
+      "title" : "The Enchiridion (first half)",
+      "words" : 7486
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/americanliterature.com\/author\/anton-chekhov\/short-story\/the-bet",
+      "night" : 2,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "by Anton Chekhov I IT WAS a dark autumn night. The old banker was walking up and down his study and remembering how, fifteen years before, he had given a",
+      "title" : "The Bet",
+      "words" : 2905
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/45236\/thirteen-ways-of-looking-at-a-blackbird",
+      "night" : 2,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "I Among twenty snowy mountains,&nbsp;&nbsp;&nbsp; The only moving thing&nbsp;&nbsp;&nbsp; Was the eye of the blackbird.&nbsp;&nbsp;&nbsp; II I was of three minds,&nbsp;&nbsp;&nbsp; Like a tree&nbsp;&nbsp;&nbsp; In which there are three blackbirds.&nbsp;&nbsp;&nbsp;",
+      "title" : "Thirteen Ways of Looking at a Blackbird",
+      "words" : 294
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.nature.com\/articles\/s41586-024-07558-y",
+      "minutes" : 25,
+      "night" : 3,
+      "result" : "pdf",
+      "seconds" : 1,
+      "title" : "Neuronal Wiring Diagram of an Adult Brain"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.nber.org\/papers\/w34910",
+      "minutes" : 207,
+      "night" : 3,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "AI, Human Cognition and Knowledge Collapse"
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/calteches.library.caltech.edu\/51\/2\/CargoCult.htm",
+      "night" : 3,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "by RICHARD P. FEYNMAN Some remarks on science, pseudoscience, and learning how to not fool yourself. Caltech’s 1974 commencement address. During the Middle Ages there were all kinds of crazy",
+      "title" : "Cargo Cult Science",
+      "words" : 3815
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.lightspeedmagazine.com\/fiction\/exhalation\/",
+      "night" : 3,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Published in Apr. 2014 (Issue 47) | 6552 words © 2008 by Ted Chiang. Originally published in Eclipse 2, edited by Jonathan Strahan. Reprinted by permission of the author. It",
+      "title" : "Exhalation",
+      "words" : 6534
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/44399\/pied-beauty",
+      "night" : 3,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Glory be to God for dappled things – &nbsp;&nbsp;&nbsp;For skies of couple-colour as a brinded cow; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For rose-moles all in stipple upon trout that swim; Fresh-firecoal chestnut-falls; finches’ wings; &nbsp;&nbsp;&nbsp;Landscape",
+      "title" : "Pied Beauty",
+      "words" : 85
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/courses.lumenlearning.com\/readinganthology\/chapter\/body-ritual-among-the-nacirema-by-horace-miner\/",
+      "night" : 4,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Most cultures exhibit a particular configuration or style. A single value or pattern of perceiving the world often leaves its stamp on several institutions in the society. Examples are “machismo”",
+      "title" : "Body Ritual among the Nacirema",
+      "words" : 2604
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.anthropic.com\/research\/project-swap",
+      "night" : 4,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Summary To see what works and what breaks when agents are sent into a market, we&nbsp;made a miniature market of Claudes—a more controlled sequel to Project Deal , our first",
+      "title" : "Project Swap: What Happens When Agents Trade for Us?",
+      "words" : 6051
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/hyperessays.net\/cotton\/book\/I\/chapter\/30\/",
+      "night" : 4,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "When King Pyrrhus invaded Italy, having viewed and considered the order of the army the Romans sent out to meet him; “I know not,” said he, “what kind of barbarians”",
+      "title" : "Of Cannibals",
+      "words" : 5883
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.lightspeedmagazine.com\/fiction\/the-ones-who-stay-and-fight\/",
+      "night" : 4,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Published in Jan. 2020 (Issue 116) | 3829 words © 2018 by N. K. Jemisin. Originally published in How Long Til Black Future Month . Reprinted by permission of the",
+      "title" : "The Ones Who Stay and Fight",
+      "words" : 3852
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/poets.org\/poem\/waiting-room",
+      "night" : 4,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "In Worcester, Massachusetts, I went with Aunt Consuelo to keep her dentist’s appointment and sat and waited for her in the dentist’s waiting room. It was winter. It got dark",
+      "title" : "In the Waiting Room",
+      "words" : 506
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.nature.com\/articles\/s41586-025-08800-x",
+      "minutes" : 25,
+      "night" : 5,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "A Natural Experiment on the Effect of Herpes Zoster Vaccination on Dementia"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/metr.org\/blog\/2025-03-19-measuring-ai-ability-to-complete-long-tasks\/",
+      "night" : 5,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Analysis code is available on GitHub . Raw data available here These are our TH1.1 measurements of the task-completion time horizons for public language models, which we are no longer",
+      "title" : "Measuring AI Ability to Complete Long Tasks",
+      "words" : 1717
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/stoics.com\/seneca_epistles_book_1.html",
+      "night" : 5,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "translated by Richard Mott Gummere Seneca greets his friend Lucilius. Continue to act thus, my dear Lucilius — set yourself free for your own sake; gather and save your time,",
+      "title" : "On Saving Time (Letter 1)",
+      "words" : 511
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.katechopin.org\/story-hour\/",
+      "night" : 5,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "by Kate Chopin Knowing that Mrs. Mallard was afflicted with a heart trouble, great care was taken to break to her as gently as possible the news of her husband’s",
+      "title" : "The Story of an Hour",
+      "words" : 1122
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/44484\/to-autumn",
+      "night" : 5,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Season of mists and mellow fruitfulness, &nbsp;&nbsp;&nbsp;Close bosom-friend of the maturing sun; Conspiring with him how to load and bless &nbsp;&nbsp;&nbsp;With fruit the vines that round the thatch-eves run; To",
+      "title" : "To Autumn",
+      "words" : 242
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/catalogimages.wiley.com\/images\/db\/pdf\/9781119622604.c01.2.pdf",
+      "minutes" : 21,
+      "night" : 6,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Art as Technique"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.oneusefulthing.org\/p\/choosing-to-stay-human",
+      "night" : 6,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "If you go to your favorite social media site, you will find it full of posts that start to look suspiciously similar to each other: Many of the comments to",
+      "title" : "Choosing to Stay Human",
+      "words" : 1791
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/www.orwellfoundation.com\/the-orwell-foundation\/orwell\/essays-and-other-works\/politics-and-the-english-language\/",
+      "night" : 6,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "This material remains under copyright in some jurisdictions, including the US, and is reproduced here with the permission of the Orwell Estate . If you value these resources, please consider",
+      "title" : "Politics and the English Language",
+      "words" : 5498
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/americanliterature.com\/author\/james-joyce\/short-story\/araby",
+      "night" : 6,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Araby"
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poetrymagazine\/poems\/44212\/the-love-song-of-j-alfred-prufrock",
+      "night" : 6,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "S’io credesse che mia risposta fosse A persona che mai tornasse al mondo, Questa fiamma staria senza piu scosse. Ma percioche giammai di questo fondo Non tornò vivo alcun, s’i’odo",
+      "title" : "The Love Song of J. Alfred Prufrock",
+      "words" : 1129
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.gwern.net\/doc\/science\/1977-purcell.pdf",
+      "minutes" : 25,
+      "night" : 7,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Life at Low Reynolds Number"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.anthropic.com\/research\/yes-claude-can-do-nine-loops",
+      "night" : 7,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "It’s not often that you issue a challenge, only to see it beaten a month later. But we’re living in unusual times. Let me introduce myself: I’m Matt von Hippel.",
+      "title" : "Yes, Claude Can Do Nine Loops",
+      "words" : 3268
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/gutenberg.org\/files\/1315\/1315-h\/1315-h.htm#link2H_4_0010",
+      "night" : 7,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "On a Piece of Chalk Macmillan's Magazine (1868) Collected Essays VIII [1] If a well were sunk at our feet in the midst of the city of Norwich, the diggers",
+      "title" : "On a Piece of Chalk",
+      "words" : 8999
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/reactormag.com\/the-lady-astronaut-of-mars\/",
+      "night" : 7,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Introductory note: Mary Robinette Kowal’s novelette “The Lady Astronaut of Mars” was first published in 2012 as part of RIP-OFF , an original audiobook anthology from Audible.com. It was later",
+      "title" : "The Lady Astronaut of Mars",
+      "words" : 8246
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/45479\/when-i-heard-the-learnd-astronomer",
+      "night" : 7,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "When I heard the learn’d astronomer, When the proofs, the figures, were ranged in columns before me, When I was shown the charts and diagrams, to add, divide, and measure",
+      "title" : "When I Heard the Learn'd Astronomer",
+      "words" : 82
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.nature.com\/articles\/s41586-022-04448-z",
+      "minutes" : 25,
+      "night" : 8,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Restoring and Attributing Ancient Texts Using Deep Neural Networks"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.anthropic.com\/research\/the-missing-map-of-the-sky",
+      "night" : 8,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "The entire sky, with the galactic center in the middle, in the ultraviolet (combining far-UV 154 nm and near-UV 232 nm). About a third of this map, including much of",
+      "title" : "The Missing Map of the Sky",
+      "words" : 1432
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/antigonejournal.com\/2023\/01\/on-not-knowing-greek\/",
+      "night" : 8,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Virginia Woolf One hundred years ago, as a diversion from writing her novel Mrs Dalloway , Virginia Woolf (1882–1941) set about describing her complex, intimate relationship with Ancient Greek. Her",
+      "title" : "On Not Knowing Greek",
+      "words" : 8180
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/americanliterature.com\/author\/guy-de-maupassant\/short-story\/the-necklace",
+      "night" : 8,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "She was one of those pretty and charming girls born, as if by an error of fate, into a family of clerks. She had no dowry, no expectations, no means",
+      "title" : "The Necklace",
+      "words" : 2795
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/51296\/ithaka-56d22eef917ec",
+      "night" : 8,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "As you set out for Ithaka hope your road is a long one, full of adventure, full of discovery. Laistrygonians, Cyclops, angry Poseidon—don’t be afraid of them: you’ll never find",
+      "title" : "Ithaka",
+      "words" : 303
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.math.utoronto.ca\/mccann\/assignments\/477\/GaleShapley62.pdf",
+      "minutes" : 24,
+      "night" : 9,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "College Admissions and the Stability of Marriage"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/digitaleconomy.stanford.edu\/app\/uploads\/2026\/08\/Canaries_August2026.pdf",
+      "minutes" : 420,
+      "night" : 9,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI"
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/classics.mit.edu\/Antoninus\/meditations.2.two.html",
+      "night" : 9,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Commentary: Quite a few comments have been posted about The Meditations . Download: A text-only version is available for download . The Meditations By Marcus Aurelius Written 167 A.C.E. Translated",
+      "title" : "Meditations, Book 2",
+      "words" : 2368
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/americanliterature.com\/author\/o-henry\/short-story\/the-gift-of-the-magi",
+      "night" : 9,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the",
+      "title" : "The Gift of the Magi",
+      "words" : 2057
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/45106\/sonnet-116-let-me-not-to-the-marriage-of-true-minds",
+      "night" : 9,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Let me not to the marriage of true minds Admit impediments; love is not love Which alters when it alteration finds, Or bends with the remover to remove. O no,",
+      "title" : "Sonnet 116",
+      "words" : 141
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/gwern.net\/doc\/psychology\/linguistics\/2024-fedorenko.pdf",
+      "minutes" : 25,
+      "night" : 10,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Language Is Primarily a Tool for Communication Rather than Thought"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.anthropic.com\/research\/tracing-thoughts-language-model",
+      "night" : 10,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Language models like Claude aren't programmed directly by humans—instead, they‘re trained on large amounts of data. During that training process, they learn their own strategies to solve problems. These strategies",
+      "title" : "Tracing the Thoughts of a Large Language Model",
+      "words" : 2866
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/paulgraham.com\/writes.html",
+      "night" : 10,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Writes and Write-Nots"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.lightspeedmagazine.com\/fiction\/mono-no-aware\/",
+      "night" : 10,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "The world is shaped like the kanji for umbrella , only written so poorly, like my handwriting, that all the parts are out of proportion. My father would be greatly",
+      "title" : "Mono no Aware",
+      "words" : 6077
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/47555\/digging",
+      "night" : 10,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Between my finger and my thumb&nbsp;&nbsp;&nbsp; The squat pen rests; snug as a gun. Under my window, a clean rasping sound&nbsp;&nbsp;&nbsp; When the spade sinks into gravelly ground:&nbsp;&nbsp;&nbsp; My father,",
+      "title" : "Digging",
+      "words" : 286
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.sfu.ca\/~allen\/Ackerlof.pdf",
+      "minutes" : 35,
+      "night" : 11,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "The Market for 'Lemons'"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/openai.com\/index\/an-alien-mind\/",
+      "night" : 11,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "In mid-2023, within the “RLSlow” research project, we saw the first results that gave us confidence that we will be able to scale the training of reasoning models, unlocking the",
+      "title" : "An Alien Mind",
+      "words" : 2967
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/essays.quotidiana.org\/bacon\/simulation_and_dissimulatio\/",
+      "night" : 11,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Of simulation and dissimulation Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth,",
+      "title" : "Of Simulation and Dissimulation",
+      "words" : 1324
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/courses.lumenlearning.com\/suny-introliterature\/?p=284",
+      "night" : 11,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "“My aunt will be down presently, Mr. Nuttel,” said a very self-possessed young lady of fifteen; “in the meantime you must try and put up with me.” Framton Nuttel endeavoured",
+      "title" : "The Open Window",
+      "words" : 1289
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/my-last-duchess",
+      "night" : 11,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "My Last Duchess My Last Duchess Original Text Robert Browning, Dramatic Lyrics (1842). FERRARA 2 Looking as if she were alive. I call 4 Worked busily a day, and there",
+      "title" : "My Last Duchess",
+      "words" : 3250
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.morrissey.unibe.ch\/arcpod\/Lecture_LiP_SS20\/02_1979_Gould_Lewontin_Spandrels.pdf",
+      "night" : 12,
+      "result" : "original page",
+      "seconds" : 20,
+      "title" : "The Spandrels of San Marco and the Panglossian Paradigm"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.quantamagazine.org\/is-ai-the-end-of-math-as-we-know-it-20261005\/",
+      "night" : 12,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "T hroughout the summer of 2026, there were plenty of signs of what was to come. Every week, it seemed, artificial intelligence models were offering proofs of decades-old mathematical conjectures.",
+      "title" : "Is AI the End of Math As We Know It?",
+      "words" : 2823
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/marktwainproject.org\/writings\/wim\/texts\/mtdp10033",
+      "night" : 12,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Was the World Made for Man?"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/web.viu.ca\/johnstoi\/kafka\/beforethelaw.htm",
+      "night" : 12,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "__________________________ Franz Kafka Before the Law __________________________ This translation by Ian Johnston of Vancouver Island University, Nanaimo, BC, has certain copyright restrictions.&nbsp;For information please use the following link:&nbsp; Copyright .",
+      "title" : "Before the Law",
+      "words" : 719
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/poets.org\/poem\/design",
+      "night" : 12,
+      "result" : "text",
+      "seconds" : 1,
+      "start" : "Search Poems Find and share the perfect poems. I found a dimpled spider, fat and white, On a white heal-all, holding up a moth Like a white piece of rigid",
+      "title" : "Design",
+      "words" : 323
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/ora.ox.ac.uk\/objects\/uuid:286d749d-5295-4ac1-be27-5161d167ba54\/files\/r79407z93b",
+      "night" : 13,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Roman-Era Lead Pollution, Blood Lead Levels and Cognitive Decline"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/asteriskmag.com\/issues\/16\/the-dream-of-an-aristotelian-machine",
+      "night" : 13,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Why alignment science took a turn towards virtue ethics. One of the more interesting stories about Benjamin Franklin, told in his Autobiography , is his attempt to cultivate in himself",
+      "title" : "The Dream of an Aristotelian Machine",
+      "words" : 3488
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/monadnock.net\/seneca\/56.html",
+      "night" : 13,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "translated by Richard Mott Gummere Seneca greets his friend Lucilius. Beshrew me if I think anything more requisite than silence for a man who secludes himself in order to study!",
+      "title" : "On Quiet and Study (Letter 56)",
+      "words" : 1350
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/armanddangour.substack.com\/p\/a-roman-werewolf",
+      "night" : 13,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "The Werewolf (from the Satyricon)"
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/onassis.org\/initiatives\/cavafy-archive\/the-canon\/waiting-for-the-barbarians",
+      "night" : 13,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Waiting for the Barbarians"
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/nectar.northampton.ac.uk\/id\/eprint\/15161\/1\/Phenomenology_and_impact_of_hallucinations_concerning_the_deceased_Elsaesser_Roe_Cooper_CUP_2021.pdf",
+      "minutes" : 30,
+      "night" : 14,
+      "result" : "pdf",
+      "seconds" : 1,
+      "title" : "The Phenomenology and Impact of Hallucinations Concerning the Deceased"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/karpathy.bearblog.dev\/animals-vs-ghosts\/",
+      "night" : 14,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "01 Oct, 2025 Finally had a chance to listen through this Dwarkesh pod with Sutton , which was interesting and amusing. As background, Sutton's \" The Bitter Lesson \" has",
+      "title" : "Animals vs Ghosts",
+      "words" : 1763
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/sourcebooks.web.fordham.edu\/ancient\/cicero-republic6.asp",
+      "night" : 14,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Ancient History Sourcebook Cicero (105-43 BCE): from On the Republic (Scipio's Dream) [Thatcher Introduction]: Marcus Tullius Cicero was the eldest son of an equestrian, though not noble, family. He was",
+      "title" : "The Dream of Scipio",
+      "words" : 4200
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.gutenberg.org\/cache\/epub\/12122\/pg12122-images.html",
+      "night" : 14,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "THE LADY OF THE BARGE AND OTHER STORIES By W. W. Jacobs I. Without, the night was cold and wet, but in the small parlour of Laburnam Villa the blinds",
+      "title" : "The Monkey's Paw",
+      "words" : 3949
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/poets.org\/poem\/because-i-could-not-stop-death-479",
+      "night" : 14,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Because I could not stop for Death — He kindly stopped for me — The Carriage held but just Ourselves — &nbsp; And Immortality. We slowly drove — He knew",
+      "title" : "Because I could not stop for Death",
+      "words" : 176
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.ias.ac.in\/article\/fulltext\/reso\/020\/03\/0260-0263",
+      "minutes" : 12,
+      "night" : 15,
+      "result" : "pdf",
+      "seconds" : 1,
+      "title" : "Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/epoch.ai\/gradient-updates\/will-financing-bottleneck-ai-compute",
+      "night" : 15,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Compute scaling has driven much of the progress in AI so far. But maintaining recent growth rates requires exponentially increasing amounts of capital: The largest frontier labs are now planning",
+      "title" : "Will Financing Bottleneck AI Compute?",
+      "words" : 2256
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/digfir-published.macmillanusa.com\/languageofcomp2e\/languageofcomp2e_ch2_12.html",
+      "night" : 15,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "The Death of the Moth"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/ibiblio.org\/eldritch\/nh\/wake.html",
+      "night" : 15,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "IN SOME OLD magazine or newspaper, I recollect a story, told as truth, of a man--let us call him Wakefield--who absented himself for a long time, from his wife. The",
+      "title" : "Wakefield",
+      "words" : 3435
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/auguries-innocence",
+      "night" : 15,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Original Text William Blake, Poems , ed. Dante Gabriel Rossetti (1863). 2 And a heaven in a wild flower, 3 Hold infinity in the palm of your hand 4 And",
+      "title" : "Auguries of Innocence",
+      "words" : 418
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/zenodo.org\/records\/1429479",
+      "night" : 16,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "October 27, 2006 The following is the full text of a paper by Sir Francis Galton first published in the March 7, 1907 issue of the scientific journal, NATURE .",
+      "title" : "Vox Populi",
+      "words" : 1156
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.noemamag.com\/let-the-people-decide-the-pace-of-frontier-ai",
+      "night" : 16,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Credits Hélène Landemore is the Damon Wells ‘58 professor of political science at Yale University and distinguished researcher at the Oxford Institute for Ethics in AI. Audrey Tang is Taiwan’s",
+      "title" : "Let the People Set the Pace of Frontier AI",
+      "words" : 2938
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/www.uvm.edu\/~jbailly\/courses\/clas158\/etexts\/funeralOrationText.html",
+      "night" : 16,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Pericles' Funeral Oration"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/eapoe.org\/WORKS\/mabbott\/tom2t042.htm",
+      "night" : 16,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "[page&nbsp;505:] THE MAN OF THE CROWD Here is a powerful treatment of the mystery hidden in every human soul, which no other soul ever knows completely. Some part of what",
+      "title" : "The Man of the Crowd",
+      "words" : 4145
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/poetryoutloud.org\/poems\/election-day-november-1884\/",
+      "night" : 16,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "If I should need to name, O Western World, your powerfulest scene and show, ‘Twould not be you, Niagara—nor you, ye limitless prairies—nor your huge rifts of canyons, Colorado, Nor",
+      "title" : "Election Day, November, 1884",
+      "words" : 174
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.gwern.net\/doc\/technology\/2000-cook.pdf",
+      "minutes" : 10,
+      "night" : 17,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "How Complex Systems Fail"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.irregular.com\/research\/addressing-recent-incidents-ongoing-findings-and-path-forward",
+      "night" : 17,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "TL;DR: This blog shares key findings from our investigation into a recently publicly reported incident involving one of our evaluation environments. Importantly, all subsequent public disclosures refer to the same",
+      "title" : "Addressing Recent Incidents: Ongoing Findings and Path Forward",
+      "words" : 2019
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/monadnock.net\/seneca\/91.html",
+      "night" : 17,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "translated by Richard Mott Gummere Seneca greets his friend Lucilius. Our friend Liberalis is now downcast; for he has just heard of the fire which has wiped out the colony",
+      "title" : "On the Burning of Lyons (Letter 91)",
+      "words" : 2396
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/standardebooks.org\/ebooks\/jack-london\/lost-face\/text\/to-build-a-fire",
+      "night" : 17,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Day had broken cold and grey, exceedingly cold and grey, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled",
+      "title" : "To Build a Fire",
+      "words" : 7081
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/47266\/the-convergence-of-the-twain",
+      "night" : 17,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "(Lines on the loss of the \"Titanic\") I &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In a solitude of the sea &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deep from human vanity, And the Pride of Life that planned her, stilly couches she. II",
+      "title" : "The Convergence of the Twain",
+      "words" : 220
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/faculty.sites.uci.edu\/eloftus\/files\/2024\/08\/LoftusPalmer_ReconstructionAuto_JVLVB1974.pdf",
+      "minutes" : 15,
+      "night" : 18,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Reconstruction of Automobile Destruction"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.dwarkesh.com\/p\/era-of-continual-learning",
+      "night" : 18,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "I have explained elsewhere why I think continual learning is needed. I don’t think you can have AIs that perform whole jobs as competently as humans if they’re forced to",
+      "title" : "8 Predictions for the Era of Continual Learning",
+      "words" : 1352
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/www.ccel.org\/ccel\/augustine\/confessions.xiii.html",
+      "night" : 18,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "BOOK TEN From autobiography to self-analysis. Augustine turns from his memories of the past to the inner mysteries of memory itself. In doing so, he reviews his motives for these",
+      "title" : "Confessions, Book 10 (on memory)",
+      "words" : 19217
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.gutenberg.org\/cache\/epub\/60976\/pg60976-images.html",
+      "night" : 18,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "ARTHUR RACKHAM’S ILLUSTRATIONS THE ALLIES’ FAIRY BOOK 6s. net A CHRISTMAS CAROL By CHARLES DICKENS 6s. net MOTHER GOOSE, THE OLD NURSERY RHYMES 6s. net ARTHUR RACKHAM’S BOOK OF PICTURES",
+      "title" : "Rip Van Winkle",
+      "words" : 8380
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/45091\/sonnet-30-when-to-the-sessions-of-sweet-silent-thought",
+      "night" : 18,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "When to the sessions of sweet silent thought I summon up remembrance of things past, I sigh the lack of many a thing I sought, And with old woes new",
+      "title" : "Sonnet 30",
+      "words" : 116
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/arxiv.org\/pdf\/1902.01265",
+      "minutes" : 40,
+      "night" : 19,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Surprised by the Hot Hand Fallacy?"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.normaltech.ai\/p\/p-doom",
+      "night" : 19,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Over two years ago we wrote a detailed deconstruction of p(doom) and argued that its primary effect is to launder vague intuitions and fears through a facade of quantification. The",
+      "title" : "AI Existential Risk Probabilities Are Too Unreliable to Inform Policy",
+      "words" : 6234
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/faculty.georgetown.edu\/jod\/boethius\/boetrans.html",
+      "night" : 19,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "&nbsp;&nbsp;&nbsp;Spell-check and verification made against printed text using Wo rdPerfect spell checker September 1994 Lorrie S. Chisholm, Electronic Text Center, University of Virgi nia Library. Scanned part of the text",
+      "title" : "The Consolation of Philosophy, Book 2",
+      "words" : 43260
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.gutenberg.org\/ebooks\/23058.html.images",
+      "night" : 19,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "By Alexander Sergeievitch Poushkin Translated by H. Twitchell Copyright, 1901, by The Current Literature Publishing Company AT the house of Naroumov, a cavalry officer, the long winter night had been",
+      "title" : "The Queen of Spades",
+      "words" : 3559
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.scottishpoetrylibrary.org.uk\/poem\/mouse\/",
+      "night" : 19,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "On Turning Her Up in Her Nest with the Plough, November, 1785 Wee , sleekit, cowrin, tim’rous beastie , O, what a panic’s in thy breastie! Thou need na start",
+      "title" : "To a Mouse",
+      "words" : 267
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.cs.princeton.edu\/~chazelle\/courses\/BIB\/turing-intelligence.pdf",
+      "minutes" : 55,
+      "night" : 20,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Computing Machinery and Intelligence"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/mustafa-suleyman.ai\/a-warning-about-model-welfare",
+      "night" : 20,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Download a highlighted marked-up version of the Claude Constitution Download the taxonomy as a PDF Introduction AIs are not conscious. They do not feel, experience, or suffer. They do not",
+      "title" : "A Warning About 'Model Welfare'",
+      "words" : 5887
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/darwin-online.org.uk\/converted\/pdf\/1863_CUL-DAR226.1.130[.2].pdf",
+      "minutes" : 10,
+      "night" : 20,
+      "result" : "pdf",
+      "seconds" : 2,
+      "title" : "Darwin among the Machines"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.yorku.ca\/lbianchi\/sts3700b\/e_m_forster.html",
+      "night" : 20,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "I &nbsp;&nbsp;THE AIR-SHIP I magine, if you can, a small room, hexagonal in shape, like the cell of a bee. It is lighted neither by window nor by lamp, yet",
+      "title" : "The Machine Stops",
+      "words" : 12159
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryloverspage.com\/poets\/dickinson\/brain_is_wider_than_sky.html",
+      "night" : 20,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "You are here: Home » British\/American Poets » Emily Dickinson » The Brain — is wider than the Sky Fr598 The Brain — is wider than the Sky — For",
+      "title" : "The Brain—is wider than the Sky",
+      "words" : 502
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/dlc.dlib.indiana.edu\/dlc\/bitstreams\/7fbfe35e-0c67-40db-938f-754f1f05df83\/download",
+      "minutes" : 25,
+      "night" : 21,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "The Tragedy of the Commons"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.aeaweb.org\/doi\/10.1257\/jep.20261505",
+      "night" : 21,
+      "result" : "text",
+      "seconds" : 1,
+      "start" : "About the JEP Editors Editorial Policy Annual Report of the Editor Research Highlights Reading Recommendations JEP in the Classroom Contact Information Journal of Economic Perspectives (pp. 3–22) Download Full Text",
+      "title" : "AI and Our Economic Future",
+      "words" : 328
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/essays.quotidiana.org\/hazlitt\/pleasure_of_hating\/",
+      "night" : 21,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "On the pleasure of hating There is a spider crawling along the matted floor of the room where I sit (not the one which has been so well allegorised in",
+      "title" : "On the Pleasure of Hating",
+      "words" : 4956
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.gutenberg.org\/files\/902\/902-h\/902-h.htm",
+      "night" : 21,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "The Project Gutenberg eBook of The Happy Prince, by Oscar Wilde This eBook is for the use of anyone anywhere in the United States and most other parts of the",
+      "title" : "The Happy Prince",
+      "words" : 19276
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/world-too-much-us",
+      "night" : 21,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "The World is too much with us The World is too much with us Original Text William Wordsworth, Poems in Two Volumes (1807). See The Manuscript of William Wordsworth's Poems,",
+      "title" : "The World Is Too Much with Us",
+      "words" : 181
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.csc2.ncsu.edu\/faculty\/mpsingh\/local\/Social\/f24\/wrap\/readings\/Watts+Strogatz-Nature-1998-393440a0.pdf",
+      "minutes" : 12,
+      "night" : 22,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Collective Dynamics of 'Small-World' Networks"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/simonwillison.net\/2026\/Sep\/27\/2026-in-llms-so-far\/",
+      "night" : 22,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "27th September 2026 On Friday I gave the closing keynote at the WeAreDevelopers World Congress North America in San Jose. I tied together the key trends from the past year",
+      "title" : "2026 in LLMs (So Far)",
+      "words" : 4649
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/www.uv.es\/~calaforr\/donne.htm",
+      "night" : 22,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "XVII . MEDITATION. PERCHANCE he for whom this bell tolls may be so ill, as that he knows not it tolls for him; and perchance I may think myself so",
+      "title" : "Meditation XVII (No Man Is an Island)",
+      "words" : 723
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/scalar.lehigh.edu\/literature-of-colonial-south-asia\/rabindranath-tagore-the-postmaster-short-story",
+      "night" : 22,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "The Postmaster"
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/dover-beach",
+      "night" : 22,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Dover Beach Dover Beach Original Text Matthew Arnold, New Poems (London: Macmillan, 1867). B-10 2583 Fisher Rare Book Library (Toronto). 2 The tide is full, the moon lies fair 3",
+      "title" : "Dover Beach",
+      "words" : 3287
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.nature.com\/articles\/s41598-021-84310-w",
+      "night" : 23,
+      "result" : "text",
+      "seconds" : 1,
+      "start" : "Introduction The Antikythera Mechanism is a cultural treasure that has engrossed scholars across many disciplines. It was a mechanical computer of bronze gears that used ground-breaking technology to make astronomical",
+      "title" : "A Model of the Cosmos in the Ancient Greek Antikythera Mechanism",
+      "words" : 7970
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/helentoner.substack.com\/p\/taking-jaggedness-seriously",
+      "night" : 23,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Taking Jaggedness Seriously"
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/math.nyu.edu\/Archimedes\/Sphere\/SphereSources.html",
+      "night" : 23,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "On the Republic, Book 1 (Archimedes' globe)"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/standardebooks.org\/ebooks\/nikolai-gogol\/short-fiction\/various-translators\/text\/the-nose",
+      "night" : 23,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "I On the 25th March, 18⁠—, a very strange occurrence took place in St. &nbsp;Petersburg. On the Ascension Avenue there lived a barber of the name of Ivan Jakovlevitch. He",
+      "title" : "The Nose",
+      "words" : 8976
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/poets.org\/poem\/archaic-torso-apollo",
+      "night" : 23,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "We cannot know his legendary head with eyes like ripening fruit. And yet his torso is still suffused with brilliance from inside, like a lamp, in which his gaze, now",
+      "title" : "Archaic Torso of Apollo",
+      "words" : 148
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/doi.org\/10.1038\/s41598-025-88894-5",
+      "night" : 24,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Main Natural glasses are uncommon but not rare on Earth 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 . The glass",
+      "title" : "Unique Formation of Organic Glass from a Human Brain in the Vesuvius Eruption of 79 CE",
+      "words" : 6300
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/scrollprize.org\/firstscroll",
+      "night" : 24,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "HISTORICAL MILESTONE This announcement is from June 25th, 2026. See Prizes for what is open today. We read an entire scroll — without ever opening it PHerc. 1667, sealed since",
+      "title" : "We Read an Entire Scroll Without Ever Opening It",
+      "words" : 1317
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/cmuntz.hosted.uark.edu\/texts\/pliny-the-younger\/pliny-on-vesuvius.html",
+      "night" : 24,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Letters 6.16 and 6.20 (on Vesuvius)"
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/gutenberg.org\/files\/375\/375-h\/375-h.htm",
+      "night" : 24,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "The Project Gutenberg eBook of An Occurrence at Owl Creek Bridge, by Ambrose Bierce This eBook is for the use of anyone anywhere in the United States and most other",
+      "title" : "An Occurrence at Owl Creek Bridge",
+      "words" : 6786
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/43290\/the-second-coming",
+      "night" : 24,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Turning and turning in the widening gyre&nbsp;&nbsp;&nbsp; The falcon cannot hear the falconer; Things fall apart; the centre cannot hold; Mere anarchy is loosed upon the world, The blood-dimmed tide",
+      "title" : "The Second Coming",
+      "words" : 174
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.suz.uzh.ch\/dam\/jcr:00000000-68cb-72db-ffff-ffffff8071db\/04.02%7B_%7Dschelling%7B_%7D71.pdf",
+      "minutes" : 30,
+      "night" : 25,
+      "result" : "pdf",
+      "seconds" : 1,
+      "title" : "Dynamic Models of Segregation"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/jack-clark.net\/2026\/10\/19\/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun\/",
+      "night" : 25,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Here’s",
+      "title" : "Import AI 477: In Which I Tell the IMF the Singularity Has Begun",
+      "words" : 4312
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/gutenberg.org\/cache\/epub\/43566\/pg43566-images.html",
+      "night" : 25,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "CHARLES LAMB. BY CHARLES LAMB Illustrated by L. J. Bridgman BOSTON D. LOTHROP COMPANY FRANKLIN AND HAWLEY STREETS Copyright, 1888 BY D. Lothrop Company. PRESSWORK BY BERWICK &amp; SMITH, BOSTON.",
+      "title" : "A Dissertation upon Roast Pig",
+      "words" : 2805
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/human.libretexts.org\/Courses\/Lumen_Learning\/Book%3A_Introduction_to_Creative_Writing_(Lumen)\/03%3A_Writing_Fiction\/03.9%3A_Short_Story%3A_Miss_Brill",
+      "night" : 25,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Although it was so brilliantly fine—the blue sky powdered with gold and great spots of light like white wine splashed over the Jardins Publiques— Miss Brill was glad that she",
+      "title" : "Miss Brill",
+      "words" : 1925
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/44367\/love-iii",
+      "night" : 25,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Love bade me welcome: yet my soul drew back, &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Guilty of dust and sin. But",
+      "title" : "Love (III)",
+      "words" : 163
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/labs.la.utexas.edu\/gilden\/files\/2016\/04\/MagicNumberSeven-Miller1956.pdf",
+      "minutes" : 30,
+      "night" : 26,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "The Magical Number Seven, Plus or Minus Two"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/singularityhub.com\/2026\/07\/16\/is-ai-making-us-dumber\/",
+      "night" : 26,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Thinking is hard. It’s no wonder we lean on technology to lighten the load. We use calculators instead of doing long division by hand, GPS or Google Maps for navigation,",
+      "title" : "Is AI Making Us Dumber?",
+      "words" : 1039
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/www.gutenberg.org\/ebooks\/18269",
+      "night" : 26,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "**Pascal's Pensées** by Blaise Pascal is a collection of fragments written in the 17th century. Left incomplete at Pascal's death in 1662, these notes were intended as a defense of",
+      "title" : "Pensées: Diversion",
+      "words" : 375
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.gutenberg.org\/files\/1952\/1952-h\/1952-h",
+      "night" : 26,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "*** START OF THE PROJECT GUTENBERG EBOOK 1952 *** By Charlotte Perkins Gilman It is very seldom that mere ordinary people like John and myself secure ancestral halls for the",
+      "title" : "The Yellow Wallpaper",
+      "words" : 6100
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/www.poetryfoundation.org\/poems\/43991\/kubla-khan",
+      "night" : 26,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Or, a vision in a dream. A Fragment. In Xanadu did Kubla Khan A stately pleasure-dome decree: Where Alph, the sacred river, ran Through caverns measureless to man &nbsp;&nbsp;&nbsp;Down to",
+      "title" : "Kubla Khan",
+      "words" : 356
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/nature.com\/articles\/s41467-024-47221-8.pdf",
+      "minutes" : 30,
+      "night" : 27,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "Contextual and Combinatorial Structure in Sperm Whale Vocalisations"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/news.northeastern.edu\/2026\/10\/22\/how-to-speak-whale\/",
+      "night" : 27,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "LONDON – Arriving on the Caribbean island of Dominica for the first time “feels a little bit like stepping into Jurassic Park,” said Giovanni Petri, professor in the Network Science",
+      "title" : "How to Speak Whale",
+      "words" : 1698
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/penelope.uchicago.edu\/Thayer\/E\/Roman\/Texts\/Plutarch\/Moralia\/Intelligence_of_Animals*\/A.html",
+      "night" : 27,
+      "result" : "text",
+      "seconds" : 1,
+      "start" : "(Vol.&nbsp;XII) Plutarch, Moralia Whether Land or Sea Animals are Cleverer &nbsp;p319&nbsp; (The speakers in the dialogue are Autobulus,⁠ 14 Soclarus,⁠ 15 Optatus, Aristotimus, Phaedimus, and Heracleon.) 16 (959) 1 1",
+      "title" : "On the Intelligence of Animals",
+      "words" : 6718
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/clarkesworldmagazine.com\/kritzer_01_15\/",
+      "night" : 27,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "2015 Nebula Award Nominee for Best Short Story 2016 Locus Awards Winner for Best Short Story 2016 Hugo Award Winner for Best Short Story I don’t want to be evil.",
+      "title" : "Cat Pictures Please",
+      "words" : 3508
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/content\/dulce-et-decorum-est",
+      "night" : 27,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Original Text Wilfred Owen, Poems By Wilfred Owen with an Introduction by Siegfried Sassoon (London: Chatto and Windus, 1921): 15. PR 6029 W4P6 Robarts Library 1 Bent double, like old",
+      "title" : "Dulce et Decorum Est",
+      "words" : 248
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/www.csc2.ncsu.edu\/faculty\/mpsingh\/local\/Social\/f25\/wrap\/readings\/Axelrod+Hamilton-evolution-cooperation-1981.pdf",
+      "minutes" : 25,
+      "night" : 28,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "The Evolution of Cooperation"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/deepmind.google\/blog\/genie-4-a-new-generation-of-world-simulation\/",
+      "night" : 28,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "October 27, 2026 Models Raia Hadsell, Diego Rivas and Hang Qi Today, we are announcing Genie 4, our new world model, which unlocks unprecedented realism and improves real-time interactive simulation.",
+      "title" : "Genie 4: A New Generation of World Simulation",
+      "words" : 1782
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/essays.quotidiana.org\/chesterton\/running_after_ones_hat\/",
+      "night" : 28,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "On running after one’s hat I feel an almost savage envy on hearing that London has been flooded in my absence, while I am in the mere country. My own",
+      "title" : "On Running After One's Hat",
+      "words" : 1592
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/apex-magazine.com\/a-witchs-guide-to-escape-a-practical-compendium-of-portal-fantasies\/",
+      "night" : 28,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "GEORGE, JC—THE RUNAWAY PRINCE—J FIC GEO 1994 You’d think it would make us happy when a kid checks out the same book a zillion times in a row, but actually",
+      "title" : "A Witch's Guide to Escape: A Practical Compendium of Portal Fantasies",
+      "words" : 4885
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/elegy-written-country-churchyard",
+      "night" : 28,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "2 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The lowing herd wind slowly o'er the lea, 3 The plowman homeward plods his weary way, 4 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And leaves the world to darkness and to me. 5 Now fades",
+      "title" : "Elegy Written in a Country Churchyard",
+      "words" : 3708
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/math.dartmouth.edu\/~matc\/MathDrama\/reading\/Wigner.html",
+      "night" : 29,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Reading Materials by Eugene Wigner \"The Unreasonable Effectiveness of Mathematics in the Natural Sciences,\" in Communications in Pure and Applied Mathematics, vol. 13, No. I (February 1960). New York: John",
+      "title" : "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+      "words" : 6478
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/www.quantamagazine.org\/how-ai-tore-through-a-mathematical-community-20260803\/",
+      "night" : 29,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "AI’s greatest mathematical successes have come from answers to problems posed by a mid-20th century iconoclast. By examining what makes the Erdős problems unique, mathematicians are trying to understand how",
+      "title" : "Why the Legendary Erdős Problems Are Falling to AI",
+      "words" : 3318
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/standardebooks.org\/ebooks\/ralph-waldo-emerson\/essays\/text\/circles",
+      "night" : 29,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Nature centres into balls, And her proud ephemerals, Fast to surface and outside, Scan the profile of the sphere; Knew they what that signified, A new genesis were here. The",
+      "title" : "Circles",
+      "words" : 4773
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/standardebooks.org\/ebooks\/h-g-wells\/short-fiction\/text\/the-country-of-the-blind",
+      "night" : 29,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Three hundred miles and more from Chimborazo , one hundred from the snows of Cotopaxi , in the wildest wastes of Ecuador ’s Andes, there lies that mysterious mountain valley,",
+      "title" : "The Country of the Blind",
+      "words" : 9527
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/definition-love",
+      "night" : 29,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Original Text Andrew Marvell, Miscellaneous Poems , ed. Mary Marvell (1681). Facs. edn.: Scolar Press, 1969. PR 3546 A1 1681A ROBA. 1 My love is of a birth as rare",
+      "title" : "The Definition of Love",
+      "words" : 208
+    },
+    {
+      "kind" : "paper",
+      "link" : "https:\/\/jamanetwork.com\/journals\/jamapsychiatry\/fullarticle\/2829811",
+      "night" : 30,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Once-Weekly Semaglutide in Adults With Alcohol Use Disorder"
+    },
+    {
+      "kind" : "ai",
+      "link" : "https:\/\/sciencedaily.com\/releases\/2026\/11\/261104004909.htm",
+      "night" : 30,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Scientists at Stanford Medicine have identified a naturally occurring molecule that could lead to a new generation of weight loss medications. Early animal experiments suggest that it can suppress appetite",
+      "title" : "AI Helps Stanford Scientists Discover a 'Natural Ozempic'",
+      "words" : 1728
+    },
+    {
+      "kind" : "essay",
+      "link" : "https:\/\/classics.mit.edu\/Epicurus\/menoec.html",
+      "night" : 30,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "Commentary: A few comments have been posted about Letter to Menoeceus . Download: A 10k text-only version is available for download . Letter to Menoeceus By Epicurus Translated by Robert",
+      "title" : "Letter to Menoeceus",
+      "words" : 1878
+    },
+    {
+      "kind" : "story",
+      "link" : "https:\/\/www.macmillanlearning.com\/studentresources\/college\/english\/meyerlit9e\/readings\/crane%20the%20open%20boat.pdf",
+      "minutes" : 40,
+      "night" : 30,
+      "result" : "pdf",
+      "seconds" : 0,
+      "title" : "The Open Boat"
+    },
+    {
+      "kind" : "poem",
+      "link" : "https:\/\/rpo.library.utoronto.ca\/poems\/ulysses",
+      "night" : 30,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "2 By this still hearth, among these barren crags, 3 Match'd with an aged wife, I mete and dole 4 Unequal laws unto a savage race, 5 That hoard, and",
+      "title" : "Ulysses",
+      "words" : 641
+    },
+    {
+      "kind" : "pick",
+      "link" : "https:\/\/www.wsj.com\/finance\/stocks\/the-blame-game-has-begun-over-anthropics-turbulent-trading-debut-280a34b1",
+      "night" : -1,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "The Blame Game Has Begun Over Anthropic's Turbulent Trading Debut"
+    },
+    {
+      "kind" : "pick",
+      "link" : "https:\/\/www.nytimes.com\/2026\/11\/20\/business\/nvidia-sec-accounting.html",
+      "night" : -1,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Nvidia Said to Face S.E.C. Probe Into Its Accounting Practices"
+    },
+    {
+      "kind" : "pick",
+      "link" : "https:\/\/www.axios.com\/2026\/11\/20\/anthropic-public-shareholders",
+      "night" : -1,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "Anthropic is public, now comes the hard part"
+    },
+    {
+      "kind" : "pick",
+      "link" : "https:\/\/www.bloomberg.com\/news\/articles\/2026-11-20\/ai-credit-risk-gauges-worsen-as-tech-selloff-roils-markets",
+      "night" : -1,
+      "result" : "original page",
+      "seconds" : 0,
+      "title" : "US Credit-Fear Hits 8-Month High as Tech Angst Roils Markets"
+    },
+    {
+      "kind" : "pick",
+      "link" : "https:\/\/techcrunch.com\/2026\/11\/19\/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development\/",
+      "night" : -1,
+      "result" : "text",
+      "seconds" : 0,
+      "start" : "As Anthropic made its Wall Street debut on Thursday in the largest IPO in history, CEO Dario Amodei reaffirmed the company’s commitment to developing AI responsibly. In his speech ahead",
+      "title" : "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
+      "words" : 1478
+    }
+  ],
+  "text" : 111
+}
