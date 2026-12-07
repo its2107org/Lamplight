@@ -2,10 +2,10 @@ import Foundation
 import Security
 import CryptoKit
 
-/// Brings in reading from the Shelf app: the things Ian saved there (still unread), and the top
+/// Brings in reading from the Shelf app: the things the owner saved there (still unread), and the top
 /// five For You picks. Anything he marks as read, deletes or dismisses in Shelf drops off here too.
 ///
-/// Shelf keeps its list in Ian's private GitHub project. It hands Lamplight the key to read it
+/// Shelf keeps its list in the owner's private GitHub project. It hands Lamplight the key to read it
 /// through iCloud Keychain, so there's nothing to type in.
 @MainActor
 final class ShelfLink: ObservableObject {

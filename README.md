@@ -1,6 +1,6 @@
 # Lamplight
 
-Ian's bedtime reading app for iPad (it works on iPhone too). Each reading night it shows that night's five pieces from the Bradbury reading challenge (a paper, an AI read, an essay, a short story and a poem) and lets him read them in a calm, warm, dark reader.
+The owner's bedtime reading app for iPad (it works on iPhone too). Each reading night it shows that night's five pieces from the Bradbury reading challenge (a paper, an AI read, an essay, a short story and a poem) and lets him read them in a calm, warm, dark reader.
 
 ## Made for bedtime
 
@@ -20,7 +20,7 @@ Each night: `night`, `date` ("Mon 12 Oct"), optional `isoDate` ("2026-10-12"), `
 
 ## How it's built
 
-Native SwiftUI (iOS 17+) with a widget extension; the Xcode project is generated from `project.yml` with XcodeGen. GitHub Actions builds it and sends it to TestFlight using the same Apple secrets and `Match-Secrets` certificate store as Ian's other apps. It rebuilds on the 1st of each month so it never expires.
+Native SwiftUI (iOS 17+) with a widget extension; the Xcode project is generated from `project.yml` with XcodeGen. GitHub Actions builds it and sends it to TestFlight using the same Apple secrets and `Match-Secrets` certificate store as the owner's other apps. It rebuilds on the 1st of each month so it never expires.
 
 ## Workflows
 

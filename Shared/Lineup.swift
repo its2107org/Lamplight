@@ -3,7 +3,7 @@ import Foundation
 /// The five kinds of reading in a night.
 enum PieceKind: String, CaseIterable, Identifiable, Codable {
     case paper, ai, essay, story, poem
-    /// Extras from the Shelf app: things Ian saved, and the top For You picks.
+    /// Extras from the Shelf app: things the owner saved, and the top For You picks.
     case saved, pick
 
     var id: String { rawValue }
