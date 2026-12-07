@@ -72,7 +72,7 @@ struct OriginalPageView: UIViewRepresentable {
         // Load the page in its light colours, then flip them dark (a page's own dark mode would flip to light).
         view.overrideUserInterfaceStyle = .light
         context.coordinator.attach(to: view)
-        view.load(URLRequest(url: url))
+        view.load(URLRequest(url: url.secured))
         return view
     }
 
@@ -188,7 +188,7 @@ struct PDFPageView: UIViewRepresentable {
     func makeUIView(context: Context) -> NightPDFView {
         let view = NightPDFView(piece: piece)
         view.callbacks = callbacks
-        view.load(url)
+        view.load(url.secured)
         view.tint(UIColor(theme.ink))
         return view
     }

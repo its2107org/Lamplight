@@ -62,8 +62,6 @@ targets:
           - CFBundleURLName: $(PRODUCT_BUNDLE_IDENTIFIER)
             CFBundleURLSchemes:
               - lamplight
-        NSAppTransportSecurity:
-          NSAllowsArbitraryLoads: true
         ShelfKeychainGroup: $(SHELF_KEYCHAIN_GROUP)
     entitlements:
       path: App/Lamplight.entitlements

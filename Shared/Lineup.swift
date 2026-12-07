@@ -94,7 +94,17 @@ struct Piece: Identifiable, Hashable, Decodable {
     private static func makeURL(_ text: String) -> URL? {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else { return nil }
-        return URL(string: trimmed) ?? trimmed.addingPercentEncoding(withAllowedCharacters: .urlFragmentAllowed).flatMap(URL.init(string:))
+        let url = URL(string: trimmed) ?? trimmed.addingPercentEncoding(withAllowedCharacters: .urlFragmentAllowed).flatMap(URL.init(string:))
+        return url?.secured
+    }
+}
+
+extension URL {
+    /// The same address over a secure connection. The app only loads secure (https) pages.
+    var secured: URL {
+        guard scheme?.lowercased() == "http", var parts = URLComponents(url: self, resolvingAgainstBaseURL: false) else { return self }
+        parts.scheme = "https"
+        return parts.url ?? self
     }
 }
 
