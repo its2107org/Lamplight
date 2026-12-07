@@ -73,15 +73,8 @@ final class PageReader: NSObject {
         // Sign-ins made on an original page (say, a newspaper) count here too.
         let cookies = await WKWebsiteDataStore.default().httpCookieStore.allCookies()
         for cookie in cookies { HTTPCookieStorage.shared.setCookie(cookie) }
-        // Plain "http" links: try the secure version first.
-        if url.scheme == "http", var parts = URLComponents(url: url, resolvingAgainstBaseURL: false) {
-            parts.scheme = "https"
-            if let secure = parts.url, let result = try? await session.data(from: secure),
-               let http = result.1 as? HTTPURLResponse, (200..<400).contains(http.statusCode) {
-                return result
-            }
-        }
-        let (data, response) = try await session.data(from: url)
+        // Only secure (https) connections: plain "http" links are upgraded.
+        let (data, response) = try await session.data(from: url.secured)
         guard let http = response as? HTTPURLResponse, (200..<400).contains(http.statusCode) else { throw Failure.badResponse }
         return (data, response)
     }
